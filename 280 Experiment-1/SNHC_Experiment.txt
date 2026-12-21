@@ -1,0 +1,137 @@
+
+C:\Users\Sarvan Kumar\OneDrive\Attachments\Desktop\Pyhton Lab Expirements\CN Lab\280 Experiment-1>ipconfig
+
+Windows IP Configuration
+
+
+Wireless LAN adapter Local Area Connection* 1:
+
+   Media State . . . . . . . . . . . : Media disconnected
+   Connection-specific DNS Suffix  . :
+
+Wireless LAN adapter Local Area Connection* 2:
+
+   Media State . . . . . . . . . . . : Media disconnected
+   Connection-specific DNS Suffix  . :
+
+Wireless LAN adapter Wi-Fi:
+
+   Connection-specific DNS Suffix  . :
+   Link-local IPv6 Address . . . . . : fe80::ebe2:f1e9:a9c5:e703%8
+   IPv4 Address. . . . . . . . . . . : 10.189.94.80
+   Subnet Mask . . . . . . . . . . . : 255.255.255.0
+   Default Gateway . . . . . . . . . : 10.189.94.221
+
+C:\Users\Sarvan Kumar\OneDrive\Attachments\Desktop\Pyhton Lab Expirements\CN Lab\280 Experiment-1>ipconfig/all
+
+Windows IP Configuration
+
+   Host Name . . . . . . . . . . . . : LAPTOP-IFQCHNMU
+   Primary Dns Suffix  . . . . . . . :
+   Node Type . . . . . . . . . . . . : Mixed
+   IP Routing Enabled. . . . . . . . : No
+   WINS Proxy Enabled. . . . . . . . : No
+
+Wireless LAN adapter Local Area Connection* 1:
+
+   Media State . . . . . . . . . . . : Media disconnected
+   Connection-specific DNS Suffix  . :
+   Description . . . . . . . . . . . : Microsoft Wi-Fi Direct Virtual Adapter
+   Physical Address. . . . . . . . . : 5A-02-05-35-5E-1E
+   DHCP Enabled. . . . . . . . . . . : Yes
+   Autoconfiguration Enabled . . . . : Yes
+
+Wireless LAN adapter Local Area Connection* 2:
+
+   Media State . . . . . . . . . . . : Media disconnected
+   Connection-specific DNS Suffix  . :
+   Description . . . . . . . . . . . : Microsoft Wi-Fi Direct Virtual Adapter #2
+   Physical Address. . . . . . . . . : 5A-02-05-35-4E-0E
+   DHCP Enabled. . . . . . . . . . . : Yes
+   Autoconfiguration Enabled . . . . : Yes
+
+Wireless LAN adapter Wi-Fi:
+
+   Connection-specific DNS Suffix  . :
+   Description . . . . . . . . . . . : MediaTek Wi-Fi 6E MT7902 Wireless LAN Card
+   Physical Address. . . . . . . . . : 58-02-05-35-7E-3E
+   DHCP Enabled. . . . . . . . . . . : Yes
+   Autoconfiguration Enabled . . . . : Yes
+   Link-local IPv6 Address . . . . . : fe80::ebe2:f1e9:a9c5:e703%8(Preferred)
+   IPv4 Address. . . . . . . . . . . : 10.189.94.80(Preferred)
+   Subnet Mask . . . . . . . . . . . : 255.255.255.0
+   Lease Obtained. . . . . . . . . . : 21 December 2026 15:37:55
+   Lease Expires . . . . . . . . . . : 21 December 2026 16:37:54
+   Default Gateway . . . . . . . . . : 10.189.94.221
+   DHCP Server . . . . . . . . . . . : 10.189.94.221
+   DHCPv6 IAID . . . . . . . . . . . : 106430981
+   DHCPv6 Client DUID. . . . . . . . : 00-01-00-01-2F-9A-4C-4D-00-0F-C9-30-FD-16
+   DNS Servers . . . . . . . . . . . : 10.189.94.221
+   NetBIOS over Tcpip. . . . . . . . : Enabled
+
+C:\Users\Sarvan Kumar\OneDrive\Attachments\Desktop\Pyhton Lab Expirements\CN Lab\280 Experiment-1>ping 127.0.0.1
+
+Pinging 127.0.0.1 with 32 bytes of data:
+Reply from 127.0.0.1: bytes=32 time<1ms TTL=128
+Reply from 127.0.0.1: bytes=32 time<1ms TTL=128
+Reply from 127.0.0.1: bytes=32 time<1ms TTL=128
+Reply from 127.0.0.1: bytes=32 time<1ms TTL=128
+
+Ping statistics for 127.0.0.1:
+    Packets: Sent = 4, Received = 4, Lost = 0 (0% loss),
+Approximate round trip times in milli-seconds:
+    Minimum = 0ms, Maximum = 0ms, Average = 0ms
+
+C:\Users\Sarvan Kumar\OneDrive\Attachments\Desktop\Pyhton Lab Expirements\CN Lab\280 Experiment-1>ping 192.168.1.1
+
+Pinging 192.168.1.1 with 32 bytes of data:
+Request timed out.
+Request timed out.
+Request timed out.
+Request timed out.
+
+Ping statistics for 192.168.1.1:
+    Packets: Sent = 4, Received = 0, Lost = 4 (100% loss),
+
+C:\Users\Sarvan Kumar\OneDrive\Attachments\Desktop\Pyhton Lab Expirements\CN Lab\280 Experiment-1>ping 8.8.8.8
+
+Pinging 8.8.8.8 with 32 bytes of data:
+Request timed out.
+Request timed out.
+Request timed out.
+Request timed out.
+
+Ping statistics for 8.8.8.8:
+    Packets: Sent = 4, Received = 0, Lost = 4 (100% loss),
+
+C:\Users\Sarvan Kumar\OneDrive\Attachments\Desktop\Pyhton Lab Expirements\CN Lab\280 Experiment-1>nslookup google.com
+DNS request timed out.
+    timeout was 2 seconds.
+Server:  UnKnown
+Address:  192.168.137.1
+
+DNS request timed out.
+    timeout was 2 seconds.
+DNS request timed out.
+    timeout was 2 seconds.
+DNS request timed out.
+    timeout was 2 seconds.
+DNS request timed out.
+    timeout was 2 seconds.
+*** Request to UnKnown timed-out
+
+C:\Users\Sarvan Kumar\OneDrive\Attachments\Desktop\Pyhton Lab Expirements\CN Lab\280 Experiment-1>tracert google.com
+
+Tracing route to google.com [192.178.174.139]
+over a maximum of 30 hops:
+
+  1  2027 ms     *        *     mike.mshome.net [192.168.137.1]
+  2  mike.mshome.net [192.168.137.1]  reports: Destination net unreachable.
+
+Trace complete.
+
+C:\Users\Sarvan Kumar\OneDrive\Attachments\Desktop\Pyhton Lab Expirements\CN Lab\280 Experiment-1>getmac
+
+Physical Address    Transport Name
+=================== ==========================================================
+58-02-05-35-7E-3E   \Device\Tcpip_{6A991AC1-AD9C-4072-B522-E0A1C64C0153}
